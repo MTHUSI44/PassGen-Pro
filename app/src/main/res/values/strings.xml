@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">PassGen Pro</string>
+    <string name="password_length">Password Length</string>
+    <string name="generate_password">Generate Password</string>
+    <string name="generated_password_label">Generated Password</string>
+    <string name="copy_to_clipboard">Copy to Clipboard</string>
+    <string name="your_password_hint">Your password</string>
+    <string name="copy_icon_desc">Copy password icon</string>
+    <string name="default_length">12</string>
+    <string name="strength_format">Strength: %1$s</string>
+    <string name="strength_weak">Weak</string>
+    <string name="strength_medium">Medium</string>
+    <string name="strength_strong">Strong</string>
+
+    <!-- Customization Strings -->
+    <string name="options_title">Customization Options</string>
+    <string name="include_uppercase">Include Uppercase (A-Z)</string>
+    <string name="include_numbers">Include Numbers (0-9)</string>
+    <string name="include_symbols">Include Symbols (@#$)</string>
+    <string name="error_no_option">Select at least one option!</string>
+
+    <!-- History & Tips Strings -->
+    <string name="view_history">View Recent History</string>
+    <string name="history_title">Recent Passwords</string>
+    <string name="clear_history">Clear History</string>
+    <string name="no_history">No history yet.</string>
+    <string name="security_tips">Security Tips</string>
+    <string name="tips_title">Password Security Tips</string>
+    <string name="tip_1">1. Longer is better: Aim for at least 12 characters.</string>
+    <string name="tip_2">2. Mix it up: Use letters, numbers, and symbols.</string>
+    <string name="tip_3">3. Don\'t reuse: Use a unique password for every account.</string>
+    <string name="close">Close</string>
+</resources>
